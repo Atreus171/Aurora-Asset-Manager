@@ -255,6 +255,7 @@ TEXT = {
         "m_alt": "Capas alternativas online...",
         "m_custom": "Capa personalizada...",
         "m_export_assets": "Exportar assets para game_covers...",
+        "import_aurora": "Importar arquivos do Aurora...",
         "set_theme": "Tema:",
         "theme_dark": "Escuro",
         "theme_light": "Claro",
@@ -468,7 +469,11 @@ TEXT = {
         "rename_ftp_err": "Não foi possível renomear no console: %s",
         "m_open_folder": "Abrir pasta do jogo",
         "m_remove_cover": "Remover capa instalada",
-        "m_remove_game": "Remover da lista",
+        "m_remove_game": "Ocultar jogo",
+        "hide_game": "Ocultar jogo",
+        "hidden_games": "Jogos ocultos...",
+        "restore_one": "Restaurar selecionado",
+        "no_hidden": "Não há jogos ocultos.",
         "m_restore_hidden": "Restaurar jogos removidos...",
         "remove_cover_confirm": "Remover a capa instalada de '%s' (%s)?\nApaga GC<tid>.asset e a capa da Import.",
         "cover_removed": "Capa removida de %s (%s).",
@@ -651,6 +656,7 @@ TEXT = {
         "m_alt": "Alternative covers online...",
         "m_custom": "Custom cover...",
         "m_export_assets": "Export assets to game_covers...",
+        "import_aurora": "Import Aurora files...",
         "set_theme": "Theme:",
         "theme_dark": "Dark",
         "theme_light": "Light",
@@ -865,7 +871,11 @@ TEXT = {
         "rename_ftp_err": "Could not rename on the console: %s",
         "m_open_folder": "Open game folder",
         "m_remove_cover": "Remove installed cover",
-        "m_remove_game": "Remove from list",
+        "m_remove_game": "Hide game",
+        "hide_game": "Hide game",
+        "hidden_games": "Hidden games...",
+        "restore_one": "Restore selected",
+        "no_hidden": "There are no hidden games.",
         "m_restore_hidden": "Restore removed games...",
         "remove_cover_confirm": "Remove the installed cover of '%s' (%s)?\nDeletes GC<tid>.asset and the Import cover.",
         "cover_removed": "Cover removed from %s (%s).",
@@ -1053,6 +1063,7 @@ TEXT = {
         "m_alt": "Portadas alternativas online...",
         "m_custom": "Portada personalizada...",
         "m_export_assets": "Exportar assets a game_covers...",
+        "import_aurora": "Importar archivos de Aurora...",
         "set_theme": "Tema:",
         "theme_dark": "Oscuro",
         "theme_light": "Claro",
@@ -1267,7 +1278,11 @@ TEXT = {
         "rename_ftp_err": "No se pudo renombrar en la consola: %s",
         "m_open_folder": "Abrir carpeta del juego",
         "m_remove_cover": "Eliminar portada instalada",
-        "m_remove_game": "Quitar de la lista",
+        "m_remove_game": "Ocultar juego",
+        "hide_game": "Ocultar juego",
+        "hidden_games": "Juegos ocultos...",
+        "restore_one": "Restaurar seleccionado",
+        "no_hidden": "No hay juegos ocultos.",
         "m_restore_hidden": "Restaurar juegos eliminados...",
         "remove_cover_confirm": "¿Eliminar la portada instalada de '%s' (%s)?\nBorra GC<tid>.asset y la portada de Import.",
         "cover_removed": "Portada eliminada de %s (%s).",
@@ -1455,6 +1470,7 @@ TEXT = {
         "m_alt": "Jaquettes alternatives en ligne...",
         "m_custom": "Jaquette personnalisée...",
         "m_export_assets": "Exporter les assets vers game_covers...",
+        "import_aurora": "Importer des fichiers Aurora...",
         "set_theme": "Thème:",
         "theme_dark": "Sombre",
         "theme_light": "Clair",
@@ -1669,7 +1685,11 @@ TEXT = {
         "rename_ftp_err": "Impossible de renommer sur la console : %s",
         "m_open_folder": "Ouvrir le dossier du jeu",
         "m_remove_cover": "Supprimer la jaquette installée",
-        "m_remove_game": "Retirer de la liste",
+        "m_remove_game": "Masquer le jeu",
+        "hide_game": "Masquer le jeu",
+        "hidden_games": "Jeux masqués...",
+        "restore_one": "Restaurer la sélection",
+        "no_hidden": "Aucun jeu masqué.",
         "m_restore_hidden": "Restaurer les jeux retirés...",
         "remove_cover_confirm": "Supprimer la jaquette installée de '%s' (%s) ?\nSupprime GC<tid>.asset et la jaquette d'Import.",
         "cover_removed": "Jaquette supprimée de %s (%s).",
@@ -1852,6 +1872,7 @@ TEXT = {
         "m_alt": "オンラインで代替カバー...",
         "m_custom": "カスタムカバー...",
         "m_export_assets": "game_coversにアセットをエクスポート...",
+        "import_aurora": "Auroraファイルをインポート...",
         "set_theme": "テーマ:",
         "theme_dark": "ダーク",
         "theme_light": "ライト",
@@ -2066,7 +2087,11 @@ TEXT = {
         "rename_ftp_err": "本体でフォルダ名を変更できませんでした: %s",
         "m_open_folder": "ゲームフォルダを開く",
         "m_remove_cover": "インストール済みカバーを削除",
-        "m_remove_game": "リストから削除",
+        "m_remove_game": "ゲームを非表示",
+        "hide_game": "ゲームを非表示",
+        "hidden_games": "非表示のゲーム...",
+        "restore_one": "選択したゲームを復元",
+        "no_hidden": "非表示のゲームはありません。",
         "m_restore_hidden": "削除したゲームを復元...",
         "remove_cover_confirm": "'%s' (%s) のインストール済みカバーを削除しますか?\nGC<tid>.asset とインポートのカバーを削除します。",
         "cover_removed": "%s (%s) のカバーを削除しました。",
@@ -2249,6 +2274,7 @@ TEXT = {
         "m_alt": "Альтернативные обложки онлайн...",
         "m_custom": "Пользовательская обложка...",
         "m_export_assets": "Экспортировать ассеты в game_covers...",
+        "import_aurora": "Импортировать файлы Aurora...",
         "set_theme": "Тема:",
         "theme_dark": "Тёмная",
         "theme_light": "Светлая",
@@ -2463,7 +2489,11 @@ TEXT = {
         "rename_ftp_err": "Не удалось переименовать на консоли: %s",
         "m_open_folder": "Открыть папку игры",
         "m_remove_cover": "Удалить установленную обложку",
-        "m_remove_game": "Убрать из списка",
+        "m_remove_game": "Скрыть игру",
+        "hide_game": "Скрыть игру",
+        "hidden_games": "Скрытые игры...",
+        "restore_one": "Восстановить выбранную",
+        "no_hidden": "Скрытых игр нет.",
         "m_restore_hidden": "Восстановить удалённые игры...",
         "remove_cover_confirm": "Удалить установленную обложку для '%s' (%s)?\nУдаляет GC<tid>.asset и обложку из Import.",
         "cover_removed": "Обложка удалена: %s (%s).",
@@ -5469,6 +5499,18 @@ class App:
         self.btn_scan.pack(side=tk.LEFT)
         self.btn_add = ttk.Button(btn_row, text=tr("add_game"), command=self.add_game)
         self.btn_add.pack(side=tk.LEFT, padx=(8, 0))
+        self.btn_hide = ttk.Button(
+            btn_row, text=tr("hide_game"), command=self.hide_selected_game
+        )
+        self.btn_hide.pack(side=tk.LEFT, padx=(8, 0))
+        self.btn_hidden = ttk.Button(
+            btn_row, text=tr("hidden_games"), command=self.manage_hidden_games
+        )
+        self.btn_hidden.pack(side=tk.LEFT, padx=(8, 0))
+        self.btn_import_aurora = ttk.Button(
+            btn_row, text=tr("import_aurora"), command=self.import_aurora_selected
+        )
+        self.btn_import_aurora.pack(side=tk.LEFT, padx=(8, 0))
         # Botão para gerenciar pastas adicionadas (ver/remover)
         self.btn_folders = ttk.Button(
             btn_row, text=tr("manage_folders"), command=self.manage_added_folders
@@ -6634,6 +6676,67 @@ class App:
         save_hidden_games(sorted(self.hidden_tids))
         self.log(tr("game_removed", self.game_title(g), tid))
         self.refresh_tree()
+
+    def hide_selected_game(self):
+        """Oculta o jogo selecionado sem apagar arquivos do disco."""
+        g = self.selected_game()
+        if g is not None:
+            self.remove_game(g)
+
+    def import_aurora_selected(self):
+        g = self.selected_game()
+        if g is not None:
+            self.import_aurora_files(g)
+
+    def manage_hidden_games(self):
+        """Permite restaurar individualmente jogos ocultos."""
+        hidden = [
+            g for g in self.games
+            if g.get("tid", "").upper() in self.hidden_tids
+        ]
+        if not hidden:
+            messagebox.showinfo(tr("info"), tr("no_hidden"))
+            return
+
+        dlg = tk.Toplevel(self.root)
+        dlg.title(tr("hidden_games"))
+        dlg.transient(self.root)
+        dlg.resizable(True, True)
+        dlg.geometry("520x320")
+
+        frame = ttk.Frame(dlg, padding=10)
+        frame.pack(fill=tk.BOTH, expand=True)
+        lb = tk.Listbox(frame, exportselection=False)
+        lb.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        sb = ttk.Scrollbar(frame, orient=tk.VERTICAL, command=lb.yview)
+        sb.pack(side=tk.RIGHT, fill=tk.Y)
+        lb.configure(yscrollcommand=sb.set)
+
+        def reload_list():
+            lb.delete(0, tk.END)
+            for game in hidden:
+                lb.insert(tk.END, "%s (%s)" % (self.game_title(game), game["tid"]))
+
+        def restore_selected():
+            sel = lb.curselection()
+            if not sel:
+                return
+            tid = hidden[sel[0]]["tid"].upper()
+            self.hidden_tids.discard(tid)
+            save_hidden_games(sorted(self.hidden_tids))
+            hidden.pop(sel[0])
+            reload_list()
+            self.refresh_tree()
+            if not hidden:
+                dlg.destroy()
+
+        reload_list()
+        actions = ttk.Frame(dlg)
+        actions.pack(fill=tk.X, padx=10, pady=(0, 10))
+        ttk.Button(
+            actions, text=tr("restore_one"), command=restore_selected
+        ).pack(side=tk.LEFT)
+        ttk.Button(actions, text=tr("close"), command=dlg.destroy).pack(side=tk.RIGHT)
 
     def restore_hidden_games(self):
         if self.busy:
@@ -8908,6 +9011,26 @@ class App:
             # A pasta foi criada vazia - avisa o usuário
             messagebox.showinfo(tr("info"), tr("assets_folder_created_empty", folder_name, target_dir))
 
+    def import_aurora_files(self, g):
+        """Importa os assets existentes numa instalação Aurora para game_covers."""
+        if self.busy:
+            return
+        current = self.aurora_path.get().strip().strip('"')
+        selected = filedialog.askdirectory(
+            title=tr("import_aurora"),
+            initialdir=current if os.path.isdir(current) else None,
+        )
+        if not selected:
+            return
+        old_path = self.aurora_path.get()
+        try:
+            # export_assets já localiza User\Import e GameData, extrai
+            # containers .asset e salva as imagens em game_covers.
+            self.aurora_path.set(selected)
+            self.export_assets(g)
+        finally:
+            self.aurora_path.set(old_path)
+
     def on_tree_menu(self, event):
         if self.busy:
             return
@@ -8936,6 +9059,10 @@ class App:
         menu.add_command(label=tr("m_alt"), command=lambda: self.alt_covers(g))
         menu.add_command(label=tr("m_custom"), command=lambda: self.install_custom(g))
         menu.add_command(label=tr("m_export_assets"), command=lambda: self.export_assets(g))
+        menu.add_command(
+            label=tr("import_aurora"),
+            command=lambda: self.import_aurora_files(g),
+        )
         menu.add_separator()
         menu.add_command(label=tr("m_rename"), command=lambda: self.rename_game(g))
         menu.add_command(label=tr("m_properties"), command=lambda: self.show_properties(g))
@@ -8948,7 +9075,7 @@ class App:
         menu.add_command(label=tr("m_remove_game"), command=lambda: self.remove_game(g))
         if self.hidden_tids:
             menu.add_separator()
-            menu.add_command(label=tr("m_restore_hidden"), command=self.restore_hidden_games)
+            menu.add_command(label=tr("hidden_games"), command=self.manage_hidden_games)
         try:
             menu.tk_popup(event.x_root, event.y_root)
         finally:
